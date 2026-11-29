@@ -1,0 +1,84 @@
+body {
+    background-color:hsl(207, 14%, 87%);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.logo {
+    font-size: 25px;
+    font-weight:bolder;
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.menu a {
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    color: black;
+}
+.menu a:hover {
+    transform: translateY(-3px);
+}
+.menu a:active {
+    transform: scale(0.98);
+}
+.header-button {
+    background-color: black;
+    color: white;
+    padding: 15px 40px;
+    cursor: pointer;
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 40px;
+    transition: all;
+}
+button:hover {
+    transform: scale(1.015);
+}
+button:active {
+    transform: scale(0.98);
+}
+.main {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 50px;
+    box-sizing: border-box;
+    gap: 40px;
+}
+.text {
+    flex-shrink: 1;
+    width: 50%;
+    min-width: 0;
+}
+.text h {
+    width: 100%;
+    text-align: left;
+    font-size: 55px;
+    font-weight:bold;
+    line-height: 1.2;
+}
+.text p {
+    width: 50%;
+    text-align: left;
+    font-size: 30px;
+}
+.picture {
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+}
+.picture img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+}
+.header {
+    display: grid;
+    align-items: center;
+}
