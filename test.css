@@ -1,0 +1,127 @@
+body {
+    background-color:hsl(207, 14%, 87%);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.logo {
+    font-size: 25px;
+    font-weight:bolder;
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.menu a {
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    color: black;
+}
+.menu a:hover {
+    transform: translateY(-3px);
+    color: gray;
+}
+.menu a:active {
+    transform: scale(0.98);
+}
+#result-screen {
+    display: none;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: hsl(207, 14%, 87%);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+.lead-text {
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+}
+.why-block {
+    display: flex;
+    border-radius: 16px;
+    padding: 20px 25px;
+    gap: 20px;
+    align-items: flex-start;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    margin-bottom: 30px;
+}
+.why-content p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+.hint-block {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 15px;
+    margin-bottom: 40px;
+    justify-content: center;
+    text-align: center;
+}
+.result-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.btn-back,.btn-next {
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn-back {
+    background: transparent;
+}
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 40px;
+}
+.option-btn {
+    display: flex;
+    align-items: center;
+    border-radius: 12px;
+    font-size: 20px;
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 10px;
+}
+.radio-circle {
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    border: 2px solid #cbd5e1;
+    border-radius: 50%;
+    margin-right: 15px;
+    position: relative;
+    flex-shrink: 0;
+}
+.quiz-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 70px;
+}
+.question-title {
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin: 20px 0 30px 0;
+    width: 100%;
+}

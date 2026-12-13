@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Твоя сфера</title>
+        <link rel="stylesheet"
+        href="test.css">
+        <body>
+            <div class="logo">
+                ПрофТест
+            </div>
+            <div class="menu">
+                <a href="index.html">Главная</a>
+                <a href="spheres.html">Сферы деятельности</a>
+                <a href="tips.html">Советы психолога</a>
+                <a href="about.html">О тесте</a>
+            </div>
+            <main class="quiz-wrapper">
+                <div class="quiz-left" id="quiz-screen">
+                    <div class="progress-container">
+                        <spane id="q-num">1</spane> из <span id="q-total">69</span>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+                <h1 class="question-title" id="question-text">Вопрос</h1>
+                <div class="options">
+                    <button class="option-btn" onclick="answer('d', this)">
+                        <span class="radio-circle"></span>Не нравится
+                    </button>
+                    <button class="option-btn" onclick="answer('u', this)">
+                        <span class="radio-circle"></span>Не знаю
+                    </button>
+                    <button class="option-btn" onclick="answer('l', this)">
+                        <span class="radio-circle"></span>Нравится
+                    </button>
+                </div>
+            </main>
+            <div id="result-screen" class="result-wrapper">
+                <div class="result-top-section">
+                    <div class="result-text-content">
+                        <span class="result-badge">Результаты теста</span>
+                        <h1 class="result-heading">Тебе подошла сфера <br>
+                        <span id="result-sphere-name" class="sphere-name">"Название"</span></h1>
+                        <p class="result-lead" id="result-short-desc">Описание</p>
+                        <div class="why-box">
+                            <div class="why-icon"></div>
+                            <div class="why-text">
+                                <h3>Почему именно эта сфера?</h3>
+                                <p id="result-why-desc">Объяснение</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="result-bottom-section">
+                        <div class="hint-box">
+                            <p>Узнай, какая профессия внутри неё твоя-пройди полный тест во вкладке "Сферы деятельности"</p>
+                        </div>
+                        <div class="result-actions">
+                            <button onclick="restartTest()" class="btn-outline">Пройти тест снова</button>
+                            <button onclick="window.location.href='spheres.html'" class="btn-solid">Перейти к сферам деятельности</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <script src="script.js">
+            </script>
+        </body>
+    </head>
+</html>

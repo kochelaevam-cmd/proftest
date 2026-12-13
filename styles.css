@@ -1,0 +1,69 @@
+body {
+    background-color:hsl(207, 14%, 87%);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.logo {
+    font-size: 25px;
+    font-weight:bolder;
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.menu a {
+    font-size: 20px;
+    text-decoration: none;
+    cursor: pointer;
+    color: black;
+}
+
+.menu a:hover {
+    transform: translateY(-3px);
+    color: gray;
+}
+.menu a:active {
+    transform: scale(0.98);
+}
+.spheres-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 80px auto 40px auto;
+}
+.sphere-btn {
+    background-color: #596273;
+    color: white;
+    padding: 15px 40px;
+    cursor: pointer;
+    font-size: 25px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-radius: 40px;
+    transition: all;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    width: 100%;
+    height: 110px;
+    min-height: 80px;
+    box-sizing: border-box;
+}
+button:hover {
+    transform: scale(1.015);
+    color: rgb(180, 179, 179);
+}
+button:active {
+    transform: scale(0.98);
+}
+.spheres-header {
+    text-align: center;
+    margin-top: 30px;
+    padding: 0 20px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.spheres-header p {
+    font-weight: lighter;
+}
